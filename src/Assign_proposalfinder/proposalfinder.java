@@ -24,23 +24,23 @@ public class proposalfinder {
 		driver.findElement(By.xpath("//input[@class='basic-edit edit section-btn']")).click();
 		Thread.sleep(1000);
 		
-		//first name
+		//-----------------------first name-----------------------
 		driver.findElement(By.id("cp-fname")).sendKeys("Deepali");
 		Thread.sleep(1000);
 		
-		//middle name
+		//-----------------------middle name-----------------------
 		driver.findElement(By.xpath("//input[@placeholder=\"Middle Name\"]")).sendKeys("Chetan");
 		Thread.sleep(1000);
 		
-		//last name
+		//-----------------------last name-----------------------
 		driver.findElement(By.id("cp-lname")).sendKeys("Gaikwad");
 		Thread.sleep(1000);
 		
-		//weight
+		//-----------------------weight-----------------------
 		driver.findElement(By.xpath("//input[@placeholder=\"Weight(Kg)\"]")).sendKeys("46");
 		Thread.sleep(1000);
 		
-		//gender
+		//-----------------------gender-----------------------
 		WebElement gender_ele = driver.findElement(By.id("cp-gender"));
 		
 		//enable field
@@ -54,7 +54,7 @@ public class proposalfinder {
 		select.selectByValue("F");
 		Thread.sleep(1000);
 		
-		//graduate
+		//-----------------------graduate-----------------------
 		WebElement graduate_ele = driver.findElement(By.id("cp-gtype"));
 		
 		//removing disabled attribute
@@ -66,7 +66,20 @@ public class proposalfinder {
 		select_graduate.selectByValue("3");
 		Thread.sleep(1000);
 		
+		//-----------------------body type-----------------------
+		WebElement body_type_ele = driver.findElement(By.id("cp-body-type"));
 				
+		//removing disabled attribute
+		js.executeScript("arguments[0].removeAttribute(\"disabled\")", body_type_ele);
+		Thread.sleep(1000);
+		
+		//selecting values from drop down
+		Select select_body_type = new Select(body_type_ele);
+		select_body_type.selectByValue("2");
+		Thread.sleep(1000);
+		
+		//-----------------------Languages Known-----------------------
+		
 		
 		driver.close();
 

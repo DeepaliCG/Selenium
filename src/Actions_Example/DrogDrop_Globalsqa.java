@@ -22,13 +22,20 @@ public class DrogDrop_Globalsqa {
 		System.out.println("maximized window");
 		Thread.sleep(5000);
 		
-		//????????? how o select image
-		WebElement source_ele = driver.findElement(By.linkText("High Tatras"));
+		//driver.switchTo().frame(0);
+		WebElement frame_1 = driver.findElement(By.xpath("//iframe[@class=\"demo-frame\"][1]"));
+		driver.switchTo().frame(frame_1);
+		
+		Thread.sleep(5000);
+			
+		
+		//need to select frame first then target an image
+		WebElement source_ele = driver.findElement(By.xpath("//img[@alt=\"The peaks of High Tatras\"]"));
 		Thread.sleep(5000);
 		
 		System.out.println("selected source image");
 		
-		WebElement dest_ele = driver.findElement(By.xpath("//div[@class='ui-widget-content ui-state-default ui-droppable']"));
+		WebElement dest_ele = driver.findElement(By.id("trash"));
 		Thread.sleep(5000);
 		
 		System.out.println("selected destination image");
