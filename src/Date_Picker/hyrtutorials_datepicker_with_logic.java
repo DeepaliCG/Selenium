@@ -4,6 +4,7 @@ import java.time.Duration;
 import java.util.List;
 
 import org.openqa.selenium.By;
+import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.chrome.ChromeDriver;
@@ -26,6 +27,10 @@ public class hyrtutorials_datepicker_with_logic {
 		
 		Thread.sleep(1000);
 		
+		JavascriptExecutor js = (JavascriptExecutor)driver;
+		js.executeScript("window.scrollBy(0,200)");
+		Thread.sleep(1000);
+		
 //		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(60));
 		
 
@@ -36,16 +41,20 @@ public class hyrtutorials_datepicker_with_logic {
 		driver.findElement(By.xpath("//input[@id='first_date_picker']")).click();
 		Thread.sleep(1000);
 		
-		String actual_year = driver.findElement(By.xpath("//span[@class='ui-datepicker-year']")).getText();
-		
-		System.out.println("Acyual Year : "+actual_year);
-		
-		String actual_month = driver.findElement(By.xpath("//span[@class='ui-datepicker-month']")).getText();
-		
-		System.out.println("Actual Month : "+actual_month);
 		
 		do
 		{
+			System.out.println("inside do loop");
+			
+			String actual_year = driver.findElement(By.xpath("//span[@class='ui-datepicker-year']")).getText();
+			
+			System.out.println("Acyual Year : "+actual_year);
+			
+			String actual_month = driver.findElement(By.xpath("//span[@class='ui-datepicker-month']")).getText();
+			
+			System.out.println("Actual Month : "+actual_month);
+			
+			
 			if((input_year.equalsIgnoreCase(actual_year)) && (input_month.equalsIgnoreCase(actual_month)))
 			
 			{

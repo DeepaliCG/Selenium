@@ -87,9 +87,9 @@ public class proposalfinder {
 
 		//-----------------------Date of Birth-----------------------
 //		WebElement dob_ele = driver.findElement(By.id("cp-dob"));
-//		js.executeScript("arguments[0].removeAttribute[\"readonly\"]", dob_ele);
+//		js.executeScript("arguments[0].removeAttribute[\"disabled\"]", dob_ele);
 //		Thread.sleep(1000);
-//		js.executeScript("arguments[0].removeAttribute(\"disabled\")", dob_ele);
+//		js.executeScript("arguments[0].removeAttribute(\"readonly\")", dob_ele);
 //		Thread.sleep(1000);
 		
 		//-----------------------Blood Group-----------------------
