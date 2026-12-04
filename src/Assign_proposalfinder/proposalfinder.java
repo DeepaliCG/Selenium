@@ -79,7 +79,17 @@ public class proposalfinder {
 		Thread.sleep(1000);
 		
 		//-----------------------Languages Known-----------------------
-//		WebElement lang_ele = driver.findElement(By.xpath("//div[@class=\"mutliSelect multiSel_Language\"]"));
+		
+		WebElement lang_ele = driver.findElement(By.xpath("//div[@class=\"mutliSelect multiSel_Language\"]"));
+
+		System.out.println("Status of language : "+lang_ele.isEnabled());
+		
+		System.out.println("before removing type = hidden");
+		
+//		js.executeScript("arguments[0].setAttribute('type','text')");
+		
+		System.out.println("after removing type = hidden");
+		
 //		Select select_lang = new Select(lang_ele);
 //		
 //		select_lang.selectByValue("Gujarati");
