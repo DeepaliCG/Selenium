@@ -10,7 +10,7 @@ import org.openqa.selenium.chrome.ChromeDriver;
 public class datepicker_with_logic {
 
 	// declaring input values of day month and year which will be selected from page
-	static String input_year = "2026";
+	static String input_year = "2025";
 	static String input_month = "November";
 	static String input_day = "2";
 
@@ -28,19 +28,21 @@ public class datepicker_with_logic {
 //		driver.findElement(By.id("datepicker1")).click();
 		Thread.sleep(1000);
 		
-		//fetching actual year which is getting displayed on web page
-		String actual_yr = driver.findElement(By.className("ui-datepicker-year")).getText();
 		
-		System.out.println("Actual Year : "+actual_yr);
-		
-		//fetching actual month which is displayed on web page
-		String actual_mnth = driver.findElement(By.xpath("//span[@class='ui-datepicker-month']")).getText();
-		System.out.println("Actual Month : "+actual_mnth);
-		Thread.sleep(1000);
 
 		
 		do
 		{
+			
+			//fetching actual year which is getting displayed on web page
+			String actual_yr = driver.findElement(By.className("ui-datepicker-year")).getText();
+			
+			System.out.println("Actual Year : "+actual_yr);
+			
+			//fetching actual month which is displayed on web page
+			String actual_mnth = driver.findElement(By.xpath("//span[@class='ui-datepicker-month']")).getText();
+			System.out.println("Actual Month : "+actual_mnth);
+			Thread.sleep(1000);
 			if((input_year.equalsIgnoreCase(actual_yr)) && (input_month.equalsIgnoreCase(actual_mnth)))
 					{
 						//getting all days into list
