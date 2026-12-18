@@ -47,8 +47,8 @@ public class OrangeHRM_login {
 		Thread.sleep(1000);
 		
 		//sending employee id
-		//driver.findElement(By.xpath("//input[@class='oxd-input oxd-input--active']")).sendKeys("123");
-		//Thread.sleep(1000);
+//		driver.findElement(By.xpath("//input[@placeholder=\"Search\"]")).sendKeys("123");
+//		Thread.sleep(1000);
 		
 		driver.findElement(By.xpath("//button[@class='oxd-button oxd-button--medium oxd-button--secondary orangehrm-left-space']")).click();
 		Thread.sleep(1000);

@@ -96,11 +96,12 @@ public class proposalfinder {
 //		Thread.sleep(1000);
 
 		//-----------------------Date of Birth-----------------------
-//		WebElement dob_ele = driver.findElement(By.id("cp-dob"));
-//		js.executeScript("arguments[0].removeAttribute[\"disabled\"]", dob_ele);
-//		Thread.sleep(1000);
-//		js.executeScript("arguments[0].removeAttribute(\"readonly\")", dob_ele);
-//		Thread.sleep(1000);
+		WebElement dob_ele = driver.findElement(By.id("cp-dob"));
+		js.executeScript("arguments[0].removeAttribute(\"readonly\")", dob_ele);
+		Thread.sleep(1000);
+		js.executeScript("arguments[0].removeAttribute[\"disabled\"]", dob_ele);
+		Thread.sleep(1000);
+		
 		
 		//-----------------------Blood Group-----------------------
 		WebElement blood_grp_ele = driver.findElement(By.id("cp-bgroup"));
